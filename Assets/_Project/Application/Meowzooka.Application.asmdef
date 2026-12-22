@@ -1,0 +1,7 @@
+{
+    "name": "Meowzooka.Application",
+    "references": [
+        "Meowzooka.Domain"
+    ],
+    "noEngineReferences": true
+}
